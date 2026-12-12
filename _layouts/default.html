@@ -9,6 +9,9 @@
 {% capture seo_tags %}{% seo %}{% endcapture %}
 {% assign seo_lines = seo_tags | newline_to_br | split: "<br />" %}
 {% for line in seo_lines %}{% unless line contains "twitter:" %}{{ line }}{% endunless %}{% endfor %}
+    <link rel="icon" href="{{ "/favicon.ico" | relative_url }}" sizes="any">
+    <link rel="icon" href="{{ "/favicon.svg" | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ "/apple-touch-icon.png" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
   </head>
@@ -23,7 +26,6 @@
 
         <p>{{ site.description | default: site.github.project_tagline }}</p>
 
-        <p class="view"><a href="{{ site.github.repository_url }}">Projekt auf GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
       </header>
       <section>
 
@@ -31,9 +33,9 @@
 
       </section>
       <footer>
-        <p>Kontakt: <a href="mailto:mail@pm4dh.net">mail@pm4dh.net</a></p>
         <p><a href="{{ "/impressum/" | relative_url }}">Impressum</a> · <a href="{{ "/datenschutz/" | relative_url }}">Datenschutz</a></p>
-        <p><small>Gepflegt von <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a> · Gehostet auf GitHub Pages · Theme von <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+        <p class="view"><a href="{{ site.github.repository_url }}">Projekt auf GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
+        <p><small>Theme von <a href="https://github.com/orderedlist">orderedlist</a></small></p>
       </footer>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
