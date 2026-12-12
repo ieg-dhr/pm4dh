@@ -1,0 +1,14 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+/* PM4DH: more space between entries */
+section h3 {
+  margin-top: 2.5em;
+}
+
+/* no extra space for an h3 directly after an h2 */
+section h2 + h3 {
+  margin-top: 0;
+}

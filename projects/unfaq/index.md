@@ -35,8 +35,8 @@ Förderreferentin der VolkswagenStiftung. Ihre Fachgebiete dort  sind u.a. Kunst
 
 ### Team
 - Fabian Cremer, Leibniz-Institut für Europäische Geschichte \
-<a href="https://orcid.org/0000-0001-8251-9727"><img alt="ORCID logo" src="/assets/orcid_16x16.png" style="height:16px; width:16px"> 0000-0001-8251-9727</a>, <a href="https://twitter.com/fabian_cremer"><img alt="Twitter logo" src="/assets/Twitter_Social_Icon_Circle_Color.png" height="16px" width="16px"> @fabian_cremer</a>
+<a href="https://orcid.org/0000-0001-8251-9727"><img alt="ORCID logo" src="/assets/orcid_16x16.png" style="height:16px; width:16px"> 0000-0001-8251-9727</a>
 - Swantje Dogunke, Thüringer Universitäts- und Landesbibliothek (ThULB) Jena \
-<a href="https://orcid.org/0000-0002-5293-7044"><img alt="ORCID logo" src="/assets/orcid_16x16.png" style="height:16px; width:16px"> 0000-0002-5293-7044</a>, <a href="https://twitter.com/swagunke"><img alt="Twitter logo" src="/assets/Twitter_Social_Icon_Circle_Color.png" height="16px" width="16px"> @swagunke</a>
+<a href="https://orcid.org/0000-0002-5293-7044"><img alt="ORCID logo" src="/assets/orcid_16x16.png" style="height:16px; width:16px"> 0000-0002-5293-7044</a>
 - Thorsten Wübbena, Leibniz-Institut für Europäische Geschichte \
-<a href="https://orcid.org/0000-0001-8172-6097"><img alt="ORCID logo" src="/assets/orcid_16x16.png" style="height:16px; width:16px"> 0000-0001-8172-6097</a>, <a href="https://twitter.com/ThWuebbena"><img alt="Twitter logo" src="/assets/Twitter_Social_Icon_Circle_Color.png" height="16px" width="16px"> @ThWuebbena</a>
+<a href="https://orcid.org/0000-0001-8172-6097"><img alt="ORCID logo" src="/assets/orcid_16x16.png" style="height:16px; width:16px"> 0000-0001-8172-6097</a>
