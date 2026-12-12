@@ -1,24 +1,38 @@
-# GitHub Actions workflow for Waystation version 1.5.0.
-# Available as the file "sample-workflow.yml" from the software
+# GitHub Actions workflow for Waystation version 1.8.
+# Based on the file "sample-workflow.yml" from the software
 # repository at https://github.com/caltechlibrary/waystation
+#
+# Archives https://pm4dh.net/ in the Wayback Machine:
+# - automatically after every push to the publishing branch (gh-pages),
+# - when a release is published,
+# - or manually from the Actions tab.
 
 name: Archive GitHub Pages
 run-name: Archive GitHub Pages in the Wayback Machine
 
 on:
+  # Fires when GitHub Pages builds the site after a push to gh-pages.
+  # Only works because this file is on the default branch (main).
+  page_build:
   release:
-    types: [public]
+    types: [published]
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Run without actually sending URLs"
         type: boolean
 
+permissions:
+  pages: read
+
 jobs:
   run-waystation:
     name: Run Waystation
     runs-on: ubuntu-latest
     steps:
-      - uses: caltechlibrary/waystation@main
+      - name: Wait until the new version is deployed
+        if: github.event_name == 'page_build'
+        run: sleep 120
+      - uses: caltechlibrary/waystation@v1.8
         with:
           dry_run: ${{github.event.inputs.dry_run || false}}
