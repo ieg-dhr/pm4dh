@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# Jekyll (lokale Vorschau)
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/

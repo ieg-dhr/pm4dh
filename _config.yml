@@ -1,3 +1,9 @@
 theme: jekyll-theme-minimal
 title: PM4DH
-logo:
+description: Aktivitäten zu Projektmanagement in den Digital Humanities
+lang: de
+locale: de_DE
+url: https://pm4dh.net
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
